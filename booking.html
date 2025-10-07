@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book your car detailing service with TYA Auto Detail. $25 deposit required to confirm appointment.">
+  <title>Book Now | TYA Auto Detail</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="images/Gorilla.png" type="image/png">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html">
+        <img src="images/Gorilla.png" alt="TYA Auto Detail Logo" class="logo">
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Booking Form Section -->
+  <main class="booking-section">
+    <div class="container">
+      <h1 class="page-title">Book Your Detail</h1>
+      <p class="subtitle">A $25 deposit is required to confirm your appointment.</p>
+      
+      <form action="#" method="POST" class="booking-form">
+        <div class="form-group">
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" name="fullname" placeholder="John Doe" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="john@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="(425) 999-1741" required>
+        </div>
+
+        <div class="form-group">
+          <label for="service">Select Service</label>
+          <select id="service" name="service" required>
+            <option value="">Choose a service...</option>
+            <option value="ultimate">Ultimate Transformation</option>
+            <option value="interior">Interior Detail</option>
+            <option value="exterior">Exterior Detail</option>
+            <option value="standard">Standard Maintenance</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="vehicle">Vehicle Type</label>
+          <select id="vehicle" name="vehicle" required>
+            <option value="">Choose vehicle type...</option>
+            <option value="sedan">Sedan</option>
+            <option value="midsuv">Mid-Size SUV</option>
+            <option value="largesuv">3-Row SUV / Truck</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Additional Notes (Optional)</label>
+          <textarea id="notes" name="notes" rows="4" placeholder="Any special requests or details we should know..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit Booking</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <img src="images/Gorilla.png" alt="TYA Logo" class="footer-logo">
+      <p>Follow TYA Auto Detail</p>
+      <div class="social-icons">
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+          <i class="fab fa-facebook"></i>
+        </a>
+        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+      <p class="footer-copy">© 2025 TYA Auto Detail. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Cookie Notice -->
+  <div id="cookie-notice">
+    <p>This site uses cookies to improve your experience. By continuing, you agree to our use of cookies.</p>
+    <button id="accept-cookie">Accept</button>
+  </div>
+
+  <script src="cookie.js"></script>
+</body>
+</html>
